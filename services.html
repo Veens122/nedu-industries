@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NEDU INDUSTRIES LTD | Premium Agricultural Commodities</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Open+Sans:wght@300;400;600&display=swap"
+        rel="stylesheet">
+    <!-- Link to your CSS file -->
+    <link rel="stylesheet" href="assets/css/style.css?v=1.0">
+</head>
+
+<body>
+    <!-- Header -->
+    <div id="header"></div>
+
+
+
+
+    <!-- Products & Services Section -->
+    <section class="products-services" id="products">
+        <div class="container">
+            <div class="section-title">
+                <h2>Products & Services</h2>
+            </div>
+
+            <div class="ps-container">
+                <div class="ps-box">
+                    <div class="ps-image">
+                        <img src="assets/images/grains.jpg" alt="Agricultural products">
+                    </div>
+                    <div class="ps-content">
+                        <h3>Export of Agro-Commodities</h3>
+                        <p>Garri, spices, grains, cassava products, ginger, cocoa, palm products, and more for
+                            international markets.</p>
+                    </div>
+                </div>
+
+                <div class="ps-box">
+                    <div class="ps-image">
+                        <img src="assets/images/farm-mechinery.jpg" alt="Agricultural machinery">
+                    </div>
+                    <div class="ps-content">
+                        <h3>Agro-Machinery & Equipment</h3>
+                        <p>Import and sales of agricultural tools, equipment, and machinery to enhance farming
+                            productivity.</p>
+                    </div>
+                </div>
+
+                <div class="ps-box">
+                    <div class="ps-image">
+                        <img src="assets/images/oils.jpg" alt="Edible oils">
+                    </div>
+                    <div class="ps-content">
+                        <h3>Edible & Cooking Oils</h3>
+                        <p>Production and distribution of high-quality edible and cooking oils for domestic and
+                            international markets.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div style="text-align: center; margin-top: 30px;">
+                <h3>Our Business Activities</h3>
+                <p>Production and processing of agricultural products • Export of agro-commodities • Import and sales of
+                    agricultural tools, equipment, and machinery • Production and distribution of edible/cooking oils •
+                    General trading of agro products • Value-added packaging and supply chain services</p>
+            </div>
+        </div>
+    </section>
+
+
+    <div id="footer"></div>
+
+    <script src="assets/js/layouts.js"></script>
+
+    <script>
+        async function loadHTML(selector, file, callback) {
+            const element = document.querySelector(selector);
+            if (!element) return;
+
+            const response = await fetch(file);
+            element.innerHTML = await response.text();
+
+            if (callback) callback();
+        }
+
+        loadHTML("#header", "snippets/header.html", initMobileMenu);
+        loadHTML("#footer", "snippets/footer.html");
+    </script>
+
+    <script src="assets/js/main.js"></script>
+
+
+
+
+
+
+</body>
+
+</html>
